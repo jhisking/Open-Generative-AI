@@ -36,3 +36,7 @@ out/
 .env
 .env.*
 !.env.example
+
+# muapi skill outputs
+.claude/muapi-skills/media_outputs/*
+!.claude/muapi-skills/media_outputs/.gitkeep
